@@ -1,8 +1,12 @@
-# 高学分水课生存指南
+# examOps / 高学分水课生存指南
 
 > 花最少的时间，拿够用的分。
 >
 > 这是一个借助 OpenClaw（龙虾）在中国大学那些「没什么用但是占学分」的课上，尽可能短时间取得高分的思路分享。
+>
+> Spend the least amount of time to score a decent grade.
+>
+> A workflow leveraging OpenClaw to maximize exam scores in minimal time for useless but high-credit courses in Chinese universities.
 
 ---
 
@@ -52,3 +56,54 @@
 ## 免责声明
 
 这套方法**纯纯的应试策略**，目标不是学会什么，而是用最短时间换一个过得去的成绩。如果你认同"效率压倒一切"，欢迎参考；如果你追求深度学习，这并不适合你。
+
+---
+
+# English Version
+
+## What This Is
+
+For professors who read off slides, exams that follow predictable patterns, and courses with interchangeable question banks across universities.
+
+Core idea: **You figure out what will be tested (A/B/C tiers), and AI turns that into ready-to-use study materials** — mind maps, condensed outlines, and curated problem sets. The goal isn't deep learning; it's passing efficiently.
+
+---
+
+## Three-Step Workflow
+
+### Step 1: Scope & Prioritize
+- Get notes or annotated slides from students who actually attended class.
+- Quickly skim through everything and label each topic as **A, B, or C**.
+- **A**: Must be able to reproduce independently. **B**: Familiar enough to explain. **C**: Aware it exists.
+
+### Step 2: Gather Materials & Plan
+- Collect past exams from your school + similar courses from other schools.
+- Schedule based on **time remaining** and **target score**.
+- Rule of thumb: reserve at least 4 days for a 3-credit course if aiming for 90+. Tight on time? Lower the target.
+
+### Step 3: Review & Output
+- Work through chapters one by one. **Output immediately after reviewing each chapter**.
+- Time allocation: **80% on A, 15% on B, 5% on C**.
+- If short on time, drop B and C to protect A.
+- **Do a full timed practice exam the day before**.
+
+---
+
+## File Structure
+
+```
+考试总结/
+├── README.md                 # Overview (this file)
+├── idea.md / idea-zh.md      # Core philosophy (EN / ZH)
+├── agents.md                 # AI context card (for AI only)
+└── workflow/
+    ├── 01-准备与定范围.md    # Step 1: Scope & Prioritize
+    ├── 02-凑资料与定计划.md  # Step 2: Gather Materials & Plan
+    └── 03-复习与输出.md      # Step 3: Review & Output
+```
+
+---
+
+## Disclaimer
+
+This is **100% exam-oriented strategy**. The goal isn't to truly learn the material; it's to spend the minimum time required for a decent grade. If you value efficiency over depth, this is for you. If you seek genuine understanding, look elsewhere.
